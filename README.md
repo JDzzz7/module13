@@ -36,7 +36,7 @@ The tests cover:
 
 ## Docker Hub
 
-[Docker Hub Repository](https://hub.docker.com/r/jdzzz7/module13)
+[Docker Hub Repository Link](https://hub.docker.com/r/jdzzz7/module13)
 
 
 # 📦 Project Setup
